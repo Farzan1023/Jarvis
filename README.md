@@ -1,2 +1,0 @@
-# Jarvis
-A story ai
